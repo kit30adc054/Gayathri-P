@@ -29,5 +29,7 @@ This project uses Artificial Intelligence and Machine Learning concepts to analy
 - Portfolio optimization study
 
 5. Conclusion
-
 This project demonstrates how AI and Python can be used to analyze financial data and understand portfolio management.
+
+##Project Output
+![Portfolio Optimization Output ](Output.png)
