@@ -1,0 +1,42 @@
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Sample stock data
+data = {
+    'Stock A': [100, 105, 110, 108, 115],
+    'Stock B': [200, 205, 202, 210, 220],
+    'Stock C': [150, 148, 155, 160, 165]
+}
+
+df = pd.DataFrame(data)
+
+# Calculate daily returns
+returns = df.pct_change().dropna()
+
+# Calculate average returns
+avg_returns = returns.mean()
+
+# Calculate risk (standard deviation)
+risk = returns.std()
+
+# Portfolio analysis
+portfolio = pd.DataFrame({
+    'Average Return': avg_returns,
+    'Risk': risk
+})
+
+print("AI Portfolio Optimization")
+print("------------------------")
+print(portfolio)
+
+# Visualize portfolio
+plt.scatter(risk, avg_returns)
+
+for stock in df.columns:
+    plt.annotate(stock, (risk[stock], avg_returns[stock]))
+
+plt.xlabel("Risk")
+plt.ylabel("Average Return")
+plt.title("Portfolio Optimization")
+plt.show()
