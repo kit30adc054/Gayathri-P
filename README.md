@@ -38,6 +38,7 @@ Project Output
 The project successfully runs using Python and machine learning concepts to analyse financial data and predict market trends.
 
 Output Screenshot
+![Project Output](Screenshot%202026-12-10%20122212.png)
 ![Project Output](./Screenshot%202026-12-10%20122212.png)
 
 "Project Output" (Screenshot%202026-12-10%20122212.png)
