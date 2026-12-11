@@ -33,3 +33,17 @@ This project demonstrates how AI and Python can be used to analyze financial dat
 
 ##Project Output
 ![Portfolio Optimization Output ](Output.png)
+Project Output
+
+The project successfully runs using Python and machine learning concepts to analyse financial data and predict market trends.
+
+Output Screenshot
+
+"Project Output" (Screenshot%202026-12-10%20122212.png)
+
+Technologies Used
+
+- Python
+- Google Colab
+- Machine Learning
+- Data Analysis
